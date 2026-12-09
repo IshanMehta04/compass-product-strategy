@@ -1,0 +1,103 @@
+{
+  "goals": [
+    {
+      "id": "G1",
+      "name": "Improve customer activation",
+      "current": 54,
+      "target": 70,
+      "unit": "% activation"
+    },
+    {
+      "id": "G2",
+      "name": "Reduce service friction",
+      "current": 72,
+      "target": 90,
+      "unit": "% self-service"
+    },
+    {
+      "id": "G3",
+      "name": "Increase reporting adoption",
+      "current": 28,
+      "target": 50,
+      "unit": "% weekly adoption"
+    }
+  ],
+  "items": [
+    {
+      "id": "P1",
+      "title": "Guided onboarding checklist",
+      "goal": "G1",
+      "reach": 800,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 4,
+      "horizon": "Now",
+      "status": "In progress",
+      "depends": []
+    },
+    {
+      "id": "P2",
+      "title": "Self-service account changes",
+      "goal": "G2",
+      "reach": 400,
+      "impact": 3,
+      "confidence": 0.8,
+      "effort": 6,
+      "horizon": "Next",
+      "status": "Planned",
+      "depends": [
+        "P4"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Scheduled reports",
+      "goal": "G3",
+      "reach": 250,
+      "impact": 2,
+      "confidence": 0.6,
+      "effort": 3,
+      "horizon": "Next",
+      "status": "Planned",
+      "depends": []
+    },
+    {
+      "id": "P4",
+      "title": "Permissions refactor",
+      "goal": "G2",
+      "reach": 120,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 3,
+      "horizon": "Now",
+      "status": "In progress",
+      "depends": []
+    },
+    {
+      "id": "P5",
+      "title": "In-app contextual tips",
+      "goal": "G1",
+      "reach": 500,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "horizon": "Later",
+      "status": "Planned",
+      "depends": [
+        "P1"
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "Instrument activation events",
+      "goal": "G1",
+      "reach": 400,
+      "impact": 2,
+      "confidence": 0.9,
+      "effort": 2,
+      "horizon": "Now",
+      "status": "Done",
+      "depends": []
+    }
+  ]
+}
