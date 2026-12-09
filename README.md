@@ -2,6 +2,18 @@
 
 A working, dependency-free product portfolio prototype.
 
+![Compass — sample analysis preview](docs/sample-analysis.svg)
+
+*Illustrative visualization of the included synthetic dataset, not a live application screenshot.*
+
+**Validation:** 7/7 automated core checks passed. [See the test plan](docs/QA.md) for remaining validation.
+
+## Example product decision
+
+The synthetic backlog ranks Instrument activation events (360) and Guided onboarding checklist (320) highest. Self-service account changes (160) is blocked by the permissions refactor; contextual tips (125) depends on activation instrumentation. Use value estimates and sequencing constraints together.
+
+**Decision to explore:** Sequence prerequisites before dependent work, even when scores are high.
+
 ## Product problem
 Cross-functional teams accumulate requests without a consistent way to explain priority, capacity and dependencies.
 
